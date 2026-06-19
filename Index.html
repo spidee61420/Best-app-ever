@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trashiest App Ever</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      transition: background 0.2s;
+      font-family: sans-serif;
+    }
+
+    #trashButton {
+      padding: 20px 40px;
+      font-size: 30px;
+      border: none;
+      border-radius: 10px;
+      background: hotpink;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="trashButton">Trash Button</button>
+
+  <script>
+    const btn = document.getElementById("trashButton");
+
+    btn.addEventListener("click", () => {
+      // generate random color
+      const randomColor = "#" + Math.floor(Math.random()*16777215).toString(16);
+      document.body.style.background = randomColor;
+    });
+  </script>
+
+</body>
+</html>
